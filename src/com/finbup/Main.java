@@ -3,11 +3,16 @@ package com.finbup;
 //Visibility
 /*
 1. Jika method atau attribut public secara eksplisit,
-   maka subclass tidak boleh mengurangi visibility (diubah jadi private atau default).
+    maka subclass tidak boleh mengurangi visibility (diubah jadi private atau default).
 2. Jika atribut dalam private secara eksplisit 
-   maka subclass pun tidak bisa mengakses. 
+    maka subclass pun tidak bisa mengakses. 
+
 3. Method atau atribut dengan final keywords akan diwariskan
 4. Method atau atribut dengan access modifier final, tidak akan bisa di-override
+
+5. Protected keyword, digunakan untuk menandai atribut atau method yang bisa diakses oleh child, 
+    meskipun dia berbeda folder/directoriy, selama dia extends superclass, maka subclassnya akan 
+    tetap bisa mengakses (tanpa harus ribet bikin setter dan getter)
 
    */
 
