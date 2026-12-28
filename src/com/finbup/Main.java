@@ -5,7 +5,11 @@ package com.finbup;
 1. Jika method atau attribut public secara eksplisit,
    maka subclass tidak boleh mengurangi visibility (diubah jadi private atau default).
 2. Jika atribut dalam private secara eksplisit 
-   maka subclass pun tidak bisa mengakses. */
+   maka subclass pun tidak bisa mengakses. 
+3. Method atau atribut dengan final keywords akan diwariskan
+4. Method atau atribut dengan access modifier final, tidak akan bisa di-override
+
+   */
 
 public class Main {
     public static void main(String[] args){
@@ -18,5 +22,12 @@ public class Main {
         hero2.show();
 
         System.out.println(hero1.getHeatlh());
+        
+        hero1.setHealth(120);
+        hero2.setHealth(400);
+        
+        System.out.println("Health diubah menjadi: " + hero1.getHeatlh());
+        System.out.println("Health diubah menjadi: " + hero2.getHeatlh());
+
     }
 }

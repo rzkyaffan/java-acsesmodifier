@@ -9,7 +9,13 @@ public class IntelHero extends Hero{
 
     //Override getHealth()
     //Kalo di Hero.java (superclass) udah public, di sini juga wajib public
+
     /* public double getHealth(){
         return this.health; //Ini tidak mau karena yang di superclass private
     } */
+
+    //Kita coba override method setHealth() //Tidak akan bisa dilakukan karena di superclass make final
+    // void setHealth(double newHealth){
+    //     System.out.println("Mencoba mengubah health");
+    // }
 }

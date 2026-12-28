@@ -14,6 +14,11 @@ public class Hero {
         return this.health;
     }
 
+    //Setter
+    final void setHealth(double newHealth){
+        this.health = newHealth;
+    }
+
     void show(){
         System.out.println("Nama Hero\t: " + this.nama);
         System.out.println("Health\t\t: " + this.health);
